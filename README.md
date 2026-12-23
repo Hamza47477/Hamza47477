@@ -2,13 +2,6 @@
 
 **AI, Robotics & Computer Vision Engineer**: Master's student in Advanced Robotics, Mechatronics and Automatic Control (ARMAC) at Université Marie & Louis Pasteur, Besançon 🇫🇷.
 
-I build robots that see and move (stereo vision, SLAM, legged locomotion, whole-body control) and the backend and AI systems behind real products (Django, FastAPI, LLM agents, RAG).
-
-- 🤖 Currently working on **MPC + whole-body control** for quadrupeds and **vision-guided humanoid behaviour** in Webots + ROS 2
-- 💼 Previously **Associate AI Engineer** at Zylo Solutions: agentic systems, RAG pipelines, voice agents, Django/FastAPI backends
-- 📄 Published: *Stereo-vision based navigation of a four-legged robot* (IJIST), my BSc Electrical Engineering thesis
-- 🔍 Looking for a **robotics / computer vision / AI internship in 2027** (France / EU)
-
 ---
 
 ### 🚀 Featured projects
